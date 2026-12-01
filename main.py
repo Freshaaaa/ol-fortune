@@ -9,7 +9,8 @@ Why this line fits the judge brief:
 2. Wise on a second read: the feed outliving you is true whether you
    read it today or a year from now.
 3. Memorable turn: "Your feed will outlive you" lands as an image before
-   the advice arrives.
+   the advice arrives — the reader pictures the feed scrolling on
+   without them, then hears the counsel.
 4. Speaks to 2026: screens, feeds, speed — the life the reader actually
    lives, in words that stay true.
 5. Generous counsel, not a scolding: it offers a life, not a lecture.
